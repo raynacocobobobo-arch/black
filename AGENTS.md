@@ -1,3 +1,5 @@
-# Black Reliquary maintenance (V3.3)
+# Black Reliquary maintenance (V3.6)
 
 Start with PROJECT.md and PROGRESS.md. Read only the files relevant to the task. Never fetch the entire repository, image bundles or ZIPs into model context. Use file metadata, line ranges, search excerpts, or programmatic filtering. Long lines can still exceed context: filter/truncate tool output before sending it to the model. Do not paste Base64, full data tables or full HTML into chat. If a task needs an image, inspect only the requested asset or ID and avoid emitting the encoded bytes. Keep each task scoped. Preserve existing game advice, source URLs, asset references, and localStorage keys unless explicitly changing them. Update PROGRESS.md and CHANGELOG.md with material changes; record uncertainties rather than inventing Wiki facts.
+
+Use GitHub history as the canonical source; preserve every historical curio interaction by ID. Economy ratings must not remove encyclopedia entries. The separate guide.html contains V3.5.1 hero/BOSS work; do not overwrite it with a standalone main guide. Update the existing Pages entry, not just a downloadable HTML.
