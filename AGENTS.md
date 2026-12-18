@@ -9,3 +9,5 @@ Current UX contract (V3.6.3): curio encyclopedia always follows the selected reg
 Enemy artwork contract: use V3.5.1 enemy-art.js / BR_ENEMY_ART and existing aliases for the kill guide; preserve the entire body (object-fit: contain). Do not regress to cropped enemyPortraits. Missing full-body images must remain visibly missing or link to matching Wiki entry, not be substituted with a head or another enemy.
 
 Do not base enemy updates only on the modular V3.2-derived file: compare the V3.5.1 historical index (2b623acc33b948bc100e109bc7e6b10d7743ff48) and preserve its named entries, encounter tags and full-body art sources. Never equate a historical index with a verified spawn table.
+
+Purchase UX contract: one balanced practical shopping list per region and mission length, not economy/max or separate optional lists. Include safety essentials and high-return curio supplies in the same total, annotate concise purposes on each card, do not render zero-quantity items, include camp food once and count firewood slots. Preserve existing unrelated data and images.
