@@ -1,4 +1,4 @@
-# 黑圣物 · Black Reliquary V3.8.3
+# 黑圣物 · Black Reliquary V3.8.4
 
 静态实战手册，GitHub Pages，主入口 index.html。目标是二三级开荒、优先直接伤害与高收益、减少无意义采购；不为了每种奇物都买补给。保持手机端紧凑、分区清楚、图片与结果对应。
 
@@ -40,3 +40,5 @@ V3.8.0 建筑升级：data/buildings.js、scripts/buildings.js 独立模块，�
 V3.8.2：建筑不可因成本缺失而省略，data/buildings.js保存branchInfo、facilityOrder、stations、extraBranches；20升级日志分支+饰品经纪词条。未知成本用null而非0；不计可升级数，合计列出未知项。级数词条不等于启用配置。新增按设施筛选。地陵减少搜刮用考古包/钥匙/绷带的预设量，食物和清障生存floor不改。
 
 V3.8.3：普通探索采购减去商人/强化预购，数量只在profiles维护；supplyMinimums保护食物、铁铲及区域附加清障预留，不再用任意医药/照明下限把建议数抬回。用途标签区分清障、急救、搜刮，避免全部叫必带。
+
+V3.8.4：采购必须统筹本地区及通用奇物。regionCurioGroups为两个模块共用筛选；base是生存/清障/急救预算，q-base是互动预算；次数是分配建议，不得当作刷出数量。卡片显示具体结果，完整用途可展开查询。
