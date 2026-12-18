@@ -49,3 +49,6 @@
 
 /* V3.7.2: compact in-game curio reference */
 .curioInfo .vendorNote{margin:3px 0;font-size:11px;line-height:1.4}.curioInfo .vendorSource{font-size:10px;margin:0}.curioInfo .roiVerdict{font-size:11px;line-height:1.35}.legacyEstimate{font-size:10px;color:var(--muted);white-space:nowrap}.curioInfo .intResult{overflow-wrap:anywhere}.curioInfo .intName{overflow-wrap:anywhere}
+
+/* V3.7.3 one enemy priority list; full-body previews */
+.enemyArtFrame{display:flex;align-items:center;justify-content:center;width:100%;height:116px;padding:0;border:0;border-radius:8px;background:var(--photo);font-size:11px;color:var(--muted);overflow:hidden;cursor:zoom-in}.enemyArtFrame .enemyPortrait{width:100%;height:100%;object-fit:contain;object-position:center bottom}.enemyCard .enemyTags span{white-space:normal}.enemyCard .enemyName a{overflow-wrap:anywhere}.enemyCard .enemyName small{overflow-wrap:anywhere}.enemyCard p{font-size:13px;line-height:1.4;margin:4px 0 0}@media(max-width:480px){.enemyArtFrame{height:108px}}
