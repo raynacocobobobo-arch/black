@@ -17,3 +17,5 @@ Non-negotiable survival floor: every standard region requires at least 3 shovels
 Quick-reference UX: use actual in-game Chinese item names (check loc2), concise item → outcome, quantities/probabilities only with evidence. Distinguish older guide estimates from verified current data. No long repeated explanation or placeholder internal IDs when localized names exist. Preserve raw/history and do not alter unrelated modules.
 
 Enemy UX: all active encounters applicable to selected region/difficulty belong in one priority list, including roaming bosses and summoned enemies. Keep compact encounter tags and specific actionable tactics, not 'check Wiki yourself'. Never treat a disabled/unsupported Darkest unit as a normal current encounter. Exact game-localized names with search aliases; full-body art only. Prioritize local supplied game assets; do not replace missing sprites with unrelated heads.
+
+Building planner: retain local inventory and levels, sum incremental costs, never mark affordability for unidentified materials or historical-only costs. Verify full costs from original town/district config when available.
