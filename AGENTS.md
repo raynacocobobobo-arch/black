@@ -5,3 +5,5 @@ Start with PROJECT.md and PROGRESS.md. Read only the files relevant to the task.
 Use GitHub history as the canonical source; preserve every historical curio interaction by ID. Economy ratings must not remove encyclopedia entries. The separate guide.html contains V3.5.1 hero/BOSS work; do not overwrite it with a standalone main guide. Update the existing Pages entry, not just a downloadable HTML.
 
 Current UX contract (V3.6.3): curio encyclopedia always follows the selected region; no cross-region, vendor-only, or risk-hide switches. Show all known applicable entries and interactions by default. Search within selected region. Keep exceptional/tutorial records in the separate rules section. Do not reintroduce redundant controls or discard historical records.
+
+Enemy artwork contract: use V3.5.1 enemy-art.js / BR_ENEMY_ART and existing aliases for the kill guide; preserve the entire body (object-fit: contain). Do not regress to cropped enemyPortraits. Missing full-body images must remain visibly missing or link to matching Wiki entry, not be substituted with a head or another enemy.
