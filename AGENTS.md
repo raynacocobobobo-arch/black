@@ -7,3 +7,5 @@ Use GitHub history as the canonical source; preserve every historical curio inte
 Current UX contract (V3.6.3): curio encyclopedia always follows the selected region; no cross-region, vendor-only, or risk-hide switches. Show all known applicable entries and interactions by default. Search within selected region. Keep exceptional/tutorial records in the separate rules section. Do not reintroduce redundant controls or discard historical records.
 
 Enemy artwork contract: use V3.5.1 enemy-art.js / BR_ENEMY_ART and existing aliases for the kill guide; preserve the entire body (object-fit: contain). Do not regress to cropped enemyPortraits. Missing full-body images must remain visibly missing or link to matching Wiki entry, not be substituted with a head or another enemy.
+
+Do not base enemy updates only on the modular V3.2-derived file: compare the V3.5.1 historical index (2b623acc33b948bc100e109bc7e6b10d7743ff48) and preserve its named entries, encounter tags and full-body art sources. Never equate a historical index with a verified spawn table.
