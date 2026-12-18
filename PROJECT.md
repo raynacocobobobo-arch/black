@@ -1,4 +1,4 @@
-# 黑圣物 · Black Reliquary V3.7.3
+# 黑圣物 · Black Reliquary V3.7.4
 
 静态实战手册，GitHub Pages，主入口 index.html。目标是二三级开荒、优先直接伤害与高收益、减少无意义采购；不为了每种奇物都买补给。保持手机端紧凑、分区清楚、图片与结果对应。
 
@@ -34,3 +34,4 @@ V3.7.1（采购硬规则）：Wiki Obstacle 明确所有普通地图均有铁铲
 V3.7.2：奇物速查只展示道具 → 明确结果；用游戏汉化物品名，旧译保留搜索。具体旧版数量标记“旧版参考”，不可当成当前版本确认。依据 Wiki Curio/Vendors/NonBossTrinkets、游戏 loc2 和旧 Steam 指南（2954848336）。保留原始 raw、historyDesc、historyItem。
 
 V3.7.3 敌人速查约定：普通敌人、光照、野生、尸鬼、召唤、游荡与当难度地区首领进入同一 1–4 优先级列表，条件仅为卡片短标签。原始 game ID/中文定位来自已提供 loc2 与 .info.darkest；难度变体不等同刷怪条件。保留历史 110 项，未开放/终局或禁用单位不混入当前三档。游戏全身原图优先；缺本地图时自动请求精确匹配 Wiki 图，不展示错误头像。
+V3.7.4：`assets/index/enemy-recovered-art.js` 包含从用户提供的 BR_missing_part03–08 等原始 Spine 2.1.27 素材重组的 38 张独立 WebP 全身图（130px 预览）；优先使用确切游戏 ID 匹配的本地图片。不要将此文件的 Base64 全文载入模型上下文。
